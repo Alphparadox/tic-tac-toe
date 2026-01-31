@@ -1,38 +1,55 @@
-.App {
+body {
+  font-family: Arial, sans-serif;
   text-align: center;
+  background-color: #f4f4f4;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.game {
+  margin-top: 40px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.status {
+  margin-bottom: 15px;
+  font-size: 18px;
+  font-weight: bold;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.board-row {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.square {
+  width: 70px;
+  height: 70px;
+  border: 2px solid #333;
+  background-color: white;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  outline: none;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.square:hover {
+  background-color: #eaeaea;
+}
+
+.square:active {
+  background-color: #ddd;
+}
+
+.game-info {
+  margin-top: 20px;
+}
+
+.game-info button {
+  margin-top: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+  border: 1px solid #333;
+  background-color: white;
+}
+
+.game-info button:hover {
+  background-color: #eee;
 }
